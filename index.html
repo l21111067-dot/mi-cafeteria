@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aromas del Valle - Cafetería</title>
+
+    <!-- Enlace al archivo CSS externo -->
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+    <!-- ENCABEZADO GLOBAL -->
+    <header>
+        <h1>Aromas del Valle</h1>
+        <p>La mejor cafetería artesanal de la ciudad</p>
+
+        <!-- Navegación: lista no ordenada con 4 enlaces -->
+        <nav>
+            <ul>
+                <li><a href="#menu">Menú</a></li>
+                <li><a href="#horario">Horario</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+                <li><a href="#catalogo">Ver catálogo</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+
+        <!-- Imagen requerida -->
+        <section>
+            <h2>Nuestro local</h2>
+            <img src="img/cafeteria.jpg" alt="Cafetería Aromas del Valle">
+        </section>
+
+        <!-- TABLA DE HORARIOS -->
+        <section id="horario">
+            <h2>Horario de Atención</h2>
+            <table>
+                <tr>
+                    <th>Día</th>
+                    <th>Horario</th>
+                </tr>
+                <tr>
+                    <td>Lunes a Viernes</td>
+                    <td>8:00 AM - 8:00 PM</td>
+                </tr>
+                <tr>
+                    <td>Sábado</td>
+                    <td>9:00 AM - 6:00 PM</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- OBJETO EMBEBIDO: VIDEO O MAPA -->
+        <section>
+            <h2>Ubicación</h2>
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18..." 
+                width="350" height="250">
+            </iframe>
+        </section>
+
+        <!-- FORMULARIO HTML5 -->
+        <section id="contacto">
+            <h2>Contáctanos</h2>
+
+            <form>
+                <!-- Campo de texto obligatorio -->
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <!-- Campo tipo email con validación HTML5 -->
+                <label for="correo">Correo electrónico:</label>
+                <input type="email" id="correo" name="correo" required>
+
+                <!-- Campo con pattern -->
+                <label for="asunto">Asunto:</label>
+                <input type="text" id="asunto" name="asunto" 
+                       pattern="[A-Za-z\s]{3,40}" 
+                       required>
+
+                <!-- Textarea -->
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" required></textarea>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+
+        <!-- SECCIÓN QUE HACE REFERENCIA AL XML -->
+        <section id="catalogo">
+            <h2>Catálogo de Servicios</h2>
+            <p>Puedes visualizar nuestro catálogo en formato XML aquí:</p>
+            <a href="datos.xml" target="_blank">Ver archivo XML</a>
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        © 2025 Aromas del Valle. Proyecto estudiantil.
+    </footer>
+
+</body>
+</html>
